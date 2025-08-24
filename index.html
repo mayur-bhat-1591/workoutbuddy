@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkoutBuddy - AI Fitness Coach</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 60px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .title {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            color: #cccccc;
+        }
+        
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+            max-width: 400px;
+        }
+        
+        .button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 20px 30px;
+            border-radius: 15px;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .button:hover {
+            background-color: #45a049;
+        }
+        
+        .stats {
+            text-align: center;
+            padding: 30px 0;
+        }
+        
+        .stats-text {
+            color: #cccccc;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        
+        .demo-info {
+            background-color: #333;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 class="title">WorkoutBuddy</h1>
+        <p class="subtitle">AI-Powered Fitness Coach</p>
+    </div>
+    
+    <div class="content">
+        <button class="button" onclick="simulateFeature('Equipment Scanning')">
+            🎥 Scan Equipment
+        </button>
+        
+        <button class="button" onclick="simulateFeature('Workout Session')">
+            🏋️ Start Workout
+        </button>
+        
+        <button class="button" onclick="simulateFeature('Progress Tracking')">
+            📊 View Progress
+        </button>
+    </div>
+    
+    <div class="stats">
+        <p class="stats-text">Weekly Goal: 0/5 days</p>
+        <p class="stats-text">Current Streak: 0 days</p>
+    </div>
+    
+    <div class="demo-info">
+        <p><strong>Demo Mode</strong></p>
+        <p>This is a web preview of the WorkoutBuddy React Native app</p>
+        <p>Full features require mobile development environment</p>
+    </div>
+
+    <script>
+        function simulateFeature(feature) {
+            alert(`${feature} feature would be implemented in the React Native app!\n\nThis includes:\n- Video equipment detection (OpenAI)\n- Voice coaching (ElevenLabs)\n- AI workout generation (Groq)\n- Audio playback tracking`);
+        }
+        
+        // Simulate some interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('WorkoutBuddy Web Demo Ready!');
+            console.log('Core Features:');
+            console.log('- Equipment Detection via ChatGPT-style video analysis');
+            console.log('- ElevenLabs voice coaching with real-time motivation');
+            console.log('- Groq-powered workout plan generation');
+            console.log('- Daily accountability tracking via audio playback');
+        });
+    </script>
+</body>
+</html>
